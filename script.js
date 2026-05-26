@@ -20,7 +20,7 @@ class Target {
     }
 }
 
-// Object Definition: Bomb (Decoy)
+// Bomb 
 class Bomb {
     constructor() {
         this.radius = 30;
@@ -31,7 +31,7 @@ class Bomb {
     }
 }
 
-// Object Definition: Crosshair
+// Crosshair
 class Crosshair {
     constructor() {
         this.x = canvas.width / 2;
